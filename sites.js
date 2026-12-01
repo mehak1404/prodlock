@@ -1,0 +1,46 @@
+const SITES = {
+  gcp: {
+    name: "Google Cloud",
+    matchField: "projects",
+    guardLinks: false,
+    groups: [
+      { id: "delete", label: "Delete / Remove", words: ["delete", "remove", "purge", "revoke", "detach"] },
+      { id: "stop", label: "Stop / Restart", words: ["stop", "restart", "reset", "suspend", "reboot", "failover", "shut down", "shutdown"] },
+      { id: "scale", label: "Scale / Resize", words: ["scale", "autoscale", "resize"] },
+      { id: "edit", label: "Edit / Save", words: ["edit", "update", "save", "upgrade", "grant access", "promote", "migrate"] },
+      { id: "deploy", label: "Deploy / Rollback", words: ["deploy", "redeploy", "rollback", "roll back", "restore", "import", "manage traffic"] },
+      { id: "ssh", label: "SSH", words: ["ssh", "open in browser window"] },
+      { id: "drain", label: "Drain / Disable", words: ["drain", "cordon", "disable"] },
+    ],
+    ignore: ["filter", "filters", "edit columns", "column display options", "/ mo"],
+  },
+  jenkins: {
+    name: "Jenkins",
+    matchField: "urls",
+    guardLinks: true,
+    groups: [
+      { id: "build", label: "Build", words: ["build"] },
+      { id: "replay", label: "Replay / Rebuild / Proceed", words: ["replay", "rebuild", "proceed"] },
+      { id: "abort", label: "Abort / Stop", words: ["abort", "stop"] },
+      { id: "delete", label: "Delete / Wipe workspace", words: ["delete", "wipe out"] },
+      { id: "configure", label: "Save configuration", words: ["save", "apply"] },
+      { id: "disable", label: "Disable", words: ["disable"] },
+      { id: "admin", label: "Restart / Script console", words: ["restart", "shutdown", "run"] },
+    ],
+    ignore: ["build history", "build time trend", "build queue", "build executor status", "builds"],
+  },
+  other: {
+    name: "Other sites",
+    matchField: "urls",
+    perSite: true,
+    guardLinks: true,
+    groups: [
+      { id: "delete", label: "Delete / Remove", words: ["delete", "remove", "destroy", "purge"] },
+      { id: "stop", label: "Stop / Restart", words: ["stop", "restart", "reset", "kill", "terminate", "shutdown", "shut down"] },
+      { id: "deploy", label: "Deploy / Release", words: ["deploy", "redeploy", "rollback", "roll back", "release", "promote", "publish"] },
+      { id: "scale", label: "Scale", words: ["scale", "resize"] },
+      { id: "save", label: "Save / Apply / Update", words: ["save", "apply", "update"] },
+    ],
+    ignore: ["filter", "filters"],
+  },
+};

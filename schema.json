@@ -1,0 +1,132 @@
+{
+  "type": "object",
+  "properties": {
+    "gcp": {
+      "title": "Google Cloud",
+      "type": "object",
+      "properties": {
+        "projects": {
+          "title": "Prod project IDs",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "off": {
+          "title": "Action groups not guarded (locks the toggles when set)",
+          "description": "Any of: delete, stop, scale, edit, deploy, ssh, drain.",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "extra": {
+          "title": "Extra words to guard",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "ignore": {
+          "title": "Button labels never guarded",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "skip": {
+          "title": "Exact button labels never guarded",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "jenkins": {
+      "title": "Jenkins",
+      "type": "object",
+      "properties": {
+        "urls": {
+          "title": "Prod URLs (prefix, or /regex/)",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "off": {
+          "title": "Action groups not guarded (locks the toggles when set)",
+          "description": "Any of: build, replay, abort, delete, configure, disable, admin.",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "extra": {
+          "title": "Extra words to guard",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "ignore": {
+          "title": "Button labels never guarded",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "skip": {
+          "title": "Exact button labels never guarded",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "other": {
+      "title": "Other sites",
+      "description": "Each site has its own URL and rules.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "title": "Prod URL (prefix, or /regex/)",
+            "type": "string"
+          },
+          "off": {
+            "title": "Action groups not guarded (locks the toggles when set)",
+            "description": "Any of: delete, stop, deploy, scale, save.",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "extra": {
+            "title": "Extra words to guard",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "ignore": {
+            "title": "Button labels never guarded",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "skip": {
+            "title": "Exact button labels never guarded",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}
