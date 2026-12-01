@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "ProdLock – Production Warning & Type-to-Confirm",
   "short_name": "ProdLock",
-  "version": "2.0.0",
+  "version": "1.0.0",
   "description": "Red production banner and type-to-confirm before risky clicks on Google Cloud, Jenkins and your own dashboards.",
   "minimum_chrome_version": "114",
   "icons": {
